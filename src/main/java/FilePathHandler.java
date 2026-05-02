@@ -1,6 +1,9 @@
+import java.nio.file.Path;
+import java.nio.file.Paths;
+
 public class FilePathHandler {
     public String getFullFilePath(String folder, String fileName) {
-        // Cố tình dùng dấu gạch chéo ngược của Windows (\)
-        return folder + "\\" + fileName;
+        Path path = Paths.get(folder, fileName);
+        return path.toString();
     }
 }
